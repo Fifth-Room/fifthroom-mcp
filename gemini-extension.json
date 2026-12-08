@@ -1,0 +1,11 @@
+{
+  "name": "fifthroom",
+  "version": "1.0.0",
+  "description": "Fifth Room AI automation, cybersecurity and commerce growth in Singapore and Southeast Asia: services, project stories, insights and enquiries. No sign-in.",
+  "mcpServers": {
+    "fifthroom": {
+      "httpUrl": "https://fifthroom.ai/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

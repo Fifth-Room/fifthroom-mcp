@@ -1,0 +1,24 @@
+{
+  "name": "fifthroom",
+  "displayName": "Fifth Room",
+  "version": "1.0.0",
+  "description": "Fifth Room AI automation, cybersecurity and commerce growth in Singapore and Southeast Asia: services, project stories, insights and enquiries. No sign-in.",
+  "author": {
+    "name": "Fifth Room",
+    "email": "hello@fifthroom.ai"
+  },
+  "homepage": "https://fifthroom.ai",
+  "repository": "https://github.com/Fifth-Room/fifthroom-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ai automation",
+    "ai agents",
+    "cybersecurity",
+    "penetration testing",
+    "social commerce",
+    "singapore",
+    "southeast asia",
+    "mcp"
+  ],
+  "logo": "assets/logo.png"
+}

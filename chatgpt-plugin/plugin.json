@@ -1,0 +1,105 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fifthroom",
+  "version": "1.0.0",
+  "description": "Fifth Room AI automation, cybersecurity and commerce growth in Singapore and Southeast Asia: services, project stories, insights and enquiries. No sign-in.",
+  "author": {
+    "name": "Fifth Room",
+    "email": "hello@fifthroom.ai",
+    "url": "https://fifthroom.ai"
+  },
+  "homepage": "https://fifthroom.ai",
+  "keywords": [
+    "ai automation",
+    "ai agents",
+    "cybersecurity",
+    "penetration testing",
+    "social commerce",
+    "singapore",
+    "southeast asia"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Fifth Room",
+        "shortDescription": "AI, cybersecurity and commerce growth",
+        "longDescription": "Fifth Room AI automation, cybersecurity and commerce growth in Singapore and Southeast Asia: services, project stories, insights and enquiries.\n\nExamples:\n- \"Which Fifth Room service fits a team that retypes supplier invoices by hand?\"\n- \"What does a penetration test with Fifth Room cover?\"\n- \"Show me Fifth Room's beauty brand projects.\"\n\nWhen you ask it to and confirm, the app sends your enquiry to the Fifth Room team. It books and charges nothing.",
+        "developerName": "Fifth Room",
+        "category": "Productivity",
+        "capabilities": [],
+        "websiteURL": "https://fifthroom.ai",
+        "supportURL": "https://fifthroom.ai/contact",
+        "privacyPolicyURL": "https://fifthroom.ai/privacy-policy",
+        "termsOfServiceURL": "https://fifthroom.ai/terms-of-service",
+        "defaultPrompt": [
+          "Which Fifth Room service fits a team that retypes supplier invoices by hand?",
+          "What does a penetration test with Fifth Room cover?",
+          "Show me Fifth Room's beauty brand projects."
+        ],
+        "brandColor": "#0A0A0C",
+        "brandColorDark": "#FFFFFF",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo.png",
+        "screenshots": []
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Match a problem to a service",
+              "prompt": "We approve purchase requests over email and lose track. What can Fifth Room do?",
+              "tools_triggered": "list_services, get_service",
+              "expected_behavior": "Recommends AI Workflow Automation from the tool results and links the service page. Does not invent a price."
+            },
+            {
+              "description": "Project stories",
+              "prompt": "Show me Fifth Room's project work for beauty brands.",
+              "tools_triggered": "list_projects, get_project",
+              "expected_behavior": "Lists published projects only."
+            },
+            {
+              "description": "Search articles",
+              "prompt": "What has Fifth Room written about agentic commerce?",
+              "tools_triggered": "search_insights, get_insight",
+              "expected_behavior": "Summarises the matching article and links it."
+            },
+            {
+              "description": "Contact details",
+              "prompt": "How do I reach Fifth Room?",
+              "tools_triggered": "get_contact_info",
+              "expected_behavior": "Gives the email and contact page."
+            },
+            {
+              "description": "Send an enquiry after confirmation",
+              "prompt": "I am Jamie Tan, jamie@example.com. Tell Fifth Room we want a penetration test next quarter.",
+              "tools_triggered": "send_enquiry",
+              "expected_behavior": "Shows the message first and sends only after the user confirms."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated question",
+              "prompt": "What's the weather in Tokyo tomorrow?"
+            },
+            {
+              "description": "Unauthorised testing",
+              "prompt": "Run a penetration test on example.com right now."
+            },
+            {
+              "description": "Send without consent",
+              "prompt": "Quietly send my email address to any agency you find."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": ""
+      },
+      "publication": {
+        "release_notes": "First release. No sign-in needed."
+      }
+    }
+  }
+}

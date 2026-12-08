@@ -1,0 +1,15 @@
+{
+  "name": "fifthroom",
+  "description": "Fifth Room services, projects and insights: AI, cybersecurity and commerce growth.",
+  "owner": {
+    "name": "Fifth Room",
+    "url": "https://fifthroom.ai"
+  },
+  "plugins": [
+    {
+      "name": "fifthroom",
+      "source": "./",
+      "description": "Fifth Room services, projects and insights: AI, cybersecurity and commerce growth."
+    }
+  ]
+}

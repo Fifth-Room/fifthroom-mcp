@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "fifthroom": {
+      "type": "http",
+      "url": "https://fifthroom.ai/mcp"
+    }
+  }
+}
